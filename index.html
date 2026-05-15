@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sochi - Sushi & Maki Sefrou</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;900&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="logo-circle">
+      <span class="logo-jp">寿司</span>
+    </div>
+    <span class="logo-text">Sochi</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+    <li><a href="#menu" class="nav-link">Menu</a></li>
+    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/212600000000" class="nav-cta" target="_blank">
+    <i class="fab fa-whatsapp"></i> Commander
+  </a>
+  <div class="burger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== ACCUEIL ===== -->
+<section id="accueil" class="hero">
+  <div class="hero-bg">
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="ripple-grid"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">🍣 Authentic Japanese</div>
+    <h1 class="hero-title">
+      <span class="title-jp">寿司</span>
+      <span class="title-main">Sochi</span>
+    </h1>
+    <p class="hero-tagline">L'art japonais du sushi au cœur de Sefrou</p>
+    <p class="hero-desc">
+      Découvrez une expérience culinaire unique — des makis frais, des sushis raffinés et des spécialités japonaises préparés avec passion par nos chefs.
+    </p>
+    <div class="hero-badges">
+      <div class="badge-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Sefrou, Ben Seffar</span>
+      </div>
+      <div class="badge-item">
+        <i class="fas fa-clock"></i>
+        <span>12h – 23h / 7j/7</span>
+      </div>
+      <div class="badge-item">
+        <i class="fas fa-motorcycle"></i>
+        <span>Livraison disponible</span>
+      </div>
+    </div>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn-primary">Voir le Menu</a>
+      <a href="https://wa.me/212600000000" class="btn-secondary" target="_blank">
+        <i class="fab fa-whatsapp"></i> Commander
+      </a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="sushi-plate">
+      <div class="plate-circle">
+        <div class="plate-inner">
+          <div class="sushi-emoji-ring">
+            <span class="s-emoji" style="--i:0">🍣</span>
+            <span class="s-emoji" style="--i:1">🍱</span>
+            <span class="s-emoji" style="--i:2">🥢</span>
+            <span class="s-emoji" style="--i:3">🍤</span>
+            <span class="s-emoji" style="--i:4">🍙</span>
+            <span class="s-emoji" style="--i:5">🥗</span>
+          </div>
+          <div class="plate-center">寿司</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" class="menu-section">
+  <div class="section-header">
+    <span class="section-tag">Notre Carte</span>
+    <h2>Menu <span class="accent">Sochi</span></h2>
+    <p>Tous nos plats sont préparés avec des ingrédients frais et de qualité</p>
+  </div>
+  <div class="menu-tabs">
+    <button class="tab-btn active" onclick="filterMenu('all')">Tout</button>
+    <button class="tab-btn" onclick="filterMenu('maki')">Makis</button>
+    <button class="tab-btn" onclick="filterMenu('sushi')">Sushis</button>
+    <button class="tab-btn" onclick="filterMenu('box')">Boxes</button>
+    <button class="tab-btn" onclick="filterMenu('boisson')">Boissons</button>
+  </div>
+  <div class="menu-grid" id="menuGrid">
+
+    <!-- MAKIS -->
+    <div class="menu-card" data-category="maki">
+      <div class="card-emoji">🌿</div>
+      <div class="card-info">
+        <h3>Maki Avocat</h3>
+        <p>Riz japonais, avocat frais, algue nori</p>
+        <span class="tag-cat">Maki</span>
+      </div>
+      <div class="card-price">35 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="maki">
+      <div class="card-emoji">🐟</div>
+      <div class="card-info">
+        <h3>Maki Thon</h3>
+        <p>Thon rouge, riz vinaigré, sésame</p>
+        <span class="tag-cat">Maki</span>
+      </div>
+      <div class="card-price">45 DH</div>
+    </div>
+
+    <div class="menu-card featured" data-category="maki">
+      <div class="featured-badge">⭐ Bestseller</div>
+      <div class="card-emoji">🦐</div>
+      <div class="card-info">
+        <h3>Maki Crevette Tempura</h3>
+        <p>Crevette croustillante, concombre, mayonnaise spicy</p>
+        <span class="tag-cat">Maki</span>
+      </div>
+      <div class="card-price">55 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="maki">
+      <div class="card-emoji">🌶️</div>
+      <div class="card-info">
+        <h3>Spicy Tuna Roll</h3>
+        <p>Thon épicé, concombre, sauce sriracha</p>
+        <span class="tag-cat">Maki</span>
+      </div>
+      <div class="card-price">50 DH</div>
+    </div>
+
+    <!-- SUSHIS -->
+    <div class="menu-card" data-category="sushi">
+      <div class="card-emoji">🍣</div>
+      <div class="card-info">
+        <h3>Nigiri Saumon</h3>
+        <p>Saumon frais sur lit de riz, 2 pièces</p>
+        <span class="tag-cat">Sushi</span>
+      </div>
+      <div class="card-price">40 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="sushi">
+      <div class="card-emoji">🐠</div>
+      <div class="card-info">
+        <h3>Nigiri Thon</h3>
+        <p>Thon rouge premium, 2 pièces</p>
+        <span class="tag-cat">Sushi</span>
+      </div>
+      <div class="card-price">45 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="sushi">
+      <div class="card-emoji">🦑</div>
+      <div class="card-info">
+        <h3>Gunkan Ikura</h3>
+        <p>Oeufs de saumon, algue, riz spécial</p>
+        <span class="tag-cat">Sushi</span>
+      </div>
+      <div class="card-price">48 DH</div>
+    </div>
+
+    <!-- BOXES -->
+    <div class="menu-card featured" data-category="box">
+      <div class="featured-badge">🔥 Populaire</div>
+      <div class="card-emoji">🍱</div>
+      <div class="card-info">
+        <h3>Box Découverte</h3>
+        <p>8 makis + 4 nigiri + edamame + soupe miso</p>
+        <span class="tag-cat">Box</span>
+      </div>
+      <div class="card-price">120 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="box">
+      <div class="card-emoji">👑</div>
+      <div class="card-info">
+        <h3>Box Premium</h3>
+        <p>16 pièces assorties + 2 entrées + boisson</p>
+        <span class="tag-cat">Box</span>
+      </div>
+      <div class="card-price">185 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="box">
+      <div class="card-emoji">👫</div>
+      <div class="card-info">
+        <h3>Box Duo</h3>
+        <p>24 pièces pour 2 personnes + 2 boissons</p>
+        <span class="tag-cat">Box</span>
+      </div>
+      <div class="card-price">220 DH</div>
+    </div>
+
+    <!-- BOISSONS -->
+    <div class="menu-card" data-category="boisson">
+      <div class="card-emoji">🍵</div>
+      <div class="card-info">
+        <h3>Thé Matcha</h3>
+        <p>Thé vert japonais authentique</p>
+        <span class="tag-cat">Boisson</span>
+      </div>
+      <div class="card-price">20 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="boisson">
+      <div class="card-emoji">🥤</div>
+      <div class="card-info">
+        <h3>Ramune Japonais</h3>
+        <p>Soda japonais aromatisé</p>
+        <span class="tag-cat">Boisson</span>
+      </div>
+      <div class="card-price">25 DH</div>
+    </div>
+
+    <div class="menu-card" data-category="boisson">
+      <div class="card-emoji">🧃</div>
+      <div class="card-info">
+        <h3>Jus Frais</h3>
+        <p>Orange, Citron ou Avocat</p>
+        <span class="tag-cat">Boisson</span>
+      </div>
+      <div class="card-price">18 DH</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALERIE ===== -->
+<section id="galerie" class="galerie-section">
+  <div class="section-header">
+    <span class="section-tag">Notre Art</span>
+    <h2>Galerie <span class="accent">Sochi</span></h2>
+    <p>Le travail de nos chefs — chaque pièce est une œuvre</p>
+  </div>
+  <div class="galerie-grid">
+
+    <div class="gal-item big">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🍣</span>
+          <h4>Plateau Signature</h4>
+          <p>Assortiment Sochi</p>
+        </div>
+        <div class="gal-bg-art">🍣🍱🥢</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #0f3460 0%, #533483 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">👨‍🍳</span>
+          <h4>Chef Youssef</h4>
+          <p>Chef Principal</p>
+        </div>
+        <div class="gal-bg-art">👨‍🍳⭐</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #e94560 0%, #c23152 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🌶️</span>
+          <h4>Spicy Roll</h4>
+          <p>Spécialité maison</p>
+        </div>
+        <div class="gal-bg-art">🌶️🔥</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🥑</span>
+          <h4>Maki Avocat</h4>
+          <p>Fraîcheur garantie</p>
+        </div>
+        <div class="gal-bg-art">🥑🌿</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #f77f00 0%, #d62828 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🦐</span>
+          <h4>Tempura Roll</h4>
+          <p>Croustillant & délicieux</p>
+        </div>
+        <div class="gal-bg-art">🦐✨</div>
+      </div>
+    </div>
+
+    <div class="gal-item big">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🍱</span>
+          <h4>Box Premium</h4>
+          <p>La Box la plus populaire</p>
+        </div>
+        <div class="gal-bg-art">🍱👑🥢</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #6a0572 0%, #ab00d6 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">👩‍🍳</span>
+          <h4>Chef Fatima</h4>
+          <p>Spécialiste Makis</p>
+        </div>
+        <div class="gal-bg-art">👩‍🍳💜</div>
+      </div>
+    </div>
+
+    <div class="gal-item">
+      <div class="gal-inner" style="background: linear-gradient(135deg, #004e89 0%, #1a659e 100%)">
+        <div class="gal-overlay">
+          <span class="gal-icon">🏮</span>
+          <h4>Ambiance Sochi</h4>
+          <p>Notre restaurant</p>
+        </div>
+        <div class="gal-bg-art">🏮🍵</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact-section">
+  <div class="section-header">
+    <span class="section-tag">Nous Trouver</span>
+    <h2>Contact <span class="accent">Sochi</span></h2>
+    <p>Commandez, réservez ou passez nous voir !</p>
+  </div>
+  <div class="contact-grid">
+
+    <div class="contact-cards">
+      <a href="https://wa.me/212600000000" target="_blank" class="contact-card whatsapp">
+        <div class="cc-icon"><i class="fab fa-whatsapp"></i></div>
+        <div class="cc-text">
+          <h4>WhatsApp</h4>
+          <p>Commander facilement</p>
+          <span>+212 6 00 00 00 00</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+
+      <a href="tel:+212600000000" class="contact-card phone">
+        <div class="cc-icon"><i class="fas fa-phone"></i></div>
+        <div class="cc-text">
+          <h4>Téléphone</h4>
+          <p>Réservation & Info</p>
+          <span>+212 6 00 00 00 00</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+
+      <div class="contact-card address">
+        <div class="cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="cc-text">
+          <h4>Adresse</h4>
+          <p>Quartier Ben Seffar</p>
+          <span>Sefrou, Fès-Meknès, Maroc</span>
+        </div>
+      </div>
+
+      <div class="contact-card hours">
+        <div class="cc-icon"><i class="fas fa-clock"></i></div>
+        <div class="cc-text">
+          <h4>Horaires</h4>
+          <p>Tous les jours</p>
+          <span>12h00 – 23h00</span>
+        </div>
+      </div>
+
+      <div class="contact-card delivery">
+        <div class="cc-icon"><i class="fas fa-motorcycle"></i></div>
+        <div class="cc-text">
+          <h4>Livraison</h4>
+          <p>Sefrou & alentours</p>
+          <span>Délai : 30–45 min</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-container">
+      <div class="map-header">
+        <i class="fas fa-location-dot"></i>
+        <span>Sochi — Sefrou, Ben Seffar</span>
+      </div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13265.0!2d-4.8328!3d33.8302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9f8b5c3f3a0001%3A0x0!2sSefrou%2C+Morocco!5e0!3m2!1sfr!2sma!4v1620000000000!5m2!1sfr!2sma"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      <a href="https://maps.google.com/?q=Sefrou+Ben+Seffar+Morocco" target="_blank" class="map-btn">
+        <i class="fas fa-directions"></i> Itinéraire
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo">
+      <div class="logo-circle small">
+        <span class="logo-jp">寿司</span>
+      </div>
+      <span class="logo-text">Sochi</span>
+    </div>
+    <p>L'art du sushi au cœur de Sefrou</p>
+    <div class="footer-links">
+      <a href="#accueil">Accueil</a>
+      <a href="#menu">Menu</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2025 Sochi Sefrou — Tous droits réservés</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
